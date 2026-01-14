@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KripikMbosri</title>
+    <link rel="stylesheet" href="../css/utama.css" />
+    <!-- feather-icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+  </head>
+  <body>
+    <!-- navigasi start-->
+    <header>
+      <nav class="navbar" aria-label="Main Navigation">
+        <a href="#" class="navbar-logo">Kripik<span>MbokSri</span></a>
+        <div class="navbar-nav">
+          <a href="#Home">Home</a>
+          <a href="#about">Tentang Kami</a>
+          <a href="#product">Product</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="navbar-user">
+          <img src="../img/download.jpg" alt="" class="navbar-profile" />
+        </div>
+      </nav>
+    </header>
+    <!-- navigasi end-->
+    <!-- content start home-->
+    <section class="container-content" id="Home">
+      <main class="content">
+        <h1>Selamat Datang Di MbokSri</h1>
+        <p>
+          Keripik MbokSri adalah produk unggulan kami dengan rasa yang gurih dan
+          pedas.
+        </p>
+        <a href="#">Beli Sekarang</a>
+      </main>
+    </section>
+    <!-- content end home-->
+    <!-- content tentang kami start-->
+    <section class="container-about" id="about">
+      <main class="about">
+        <h1>Keripik MbokSri</h1>
+        <p>
+          Kripik Mbok Sri adalah usaha makanan ringan asal Bandung yang bergerak
+          di bidang produksi dan penjualan aneka kripik tradisional. Usaha ini
+          didirikan dengan tujuan menghadirkan camilan berkualitas yang lezat,
+          renyah, dan terjangkau bagi semua kalangan. Kripik Mbok Sri
+          mengutamakan penggunaan bahan baku pilihan serta proses produksi yang
+          higienis untuk menjaga cita rasa dan kualitas produk. Dengan resep
+          khas dan rasa autentik, Kripik Mbok Sri terus berinovasi menghadirkan
+          berbagai varian kripik yang digemari masyarakat. Seiring perkembangan
+          zaman, Kripik Mbok Sri tidak hanya melayani pasar lokal, tetapi juga
+          memperluas pemasaran melalui penjualan online. Dengan komitmen pada
+          kualitas dan kepuasan pelanggan, Kripik Mbok Sri berupaya menjadi
+          salah satu produk kripik unggulan dari Bandung.
+        </p>
+        <div class="about-tentangkami">
+          <a href="learnmore-about.html"><button type="button">Selengkapnya <i data-feather="arrow-up-right"></i></button></a>
+          <!-- <a href="team.html"><button type="button">Team</button></a> -->
+        </div>
+      </main>
+      <div class="img-about">
+      <img src="../img/logo.png" alt="" /></div>
+    </section>
+    <!-- content tentang kami end-->
+    <!-- content product start -->
+    <section class="container-product" id="product">
+      <div class="product">
+        <h1>Keripik<span>MbokSri</span></h1>
+
+        <div class="product-list">
+          <!-- PRODUCT 1 -->
+          <div class="product-price">
+            <img src="../img/balado.png" alt="" />
+            <div class="caption-price">
+              <p>Kripik Balado</p>
+              <p><span>(pedas, gurih dan sedikit manis)</span></p>
+              <p>Rp. 13.000</p>
+              <button
+                type="button"
+                onclick="openProduct(
+              '../img/balado.png',
+              'Kripik Balado',
+              'Pedas, gurih, dan sedikit manis',
+              'Rp. 15.000'
+            )"
+              >
+                Detail Product
+              </button>
+            </div>
+          </div>
+
+          <!-- PRODUCT 2 -->
+          <div class="product-price">
+            <img src="../img/kejubawang.png" alt="" />
+            <div class="caption-price">
+              <p>Kripik Keju Bawang</p>
+              <p><span>(keju asin dan berlemak)</span></p>
+              <p>Rp. 13.000</p>
+              <button
+                type="button"
+                onclick="openProduct(
+              '../img/kejubawang.png',
+              'Kripik Keju Bawang',
+              'Keju asin dengan aroma bawang',
+              'Rp. 15.000'
+            )"
+              >
+                Detail Product
+              </button>
+            </div>
+          </div>
+
+          <!-- PRODUCT 3 -->
+          <div class="product-price">
+            <img src="../img/originall.png" alt="" />
+            <div class="caption-price">
+              <p>Original</p>
+              <p><span>(Original)</span></p>
+              <p>Rp. 10.000</p>
+              <button
+                type="button"
+                onclick="openProduct(
+              '../img/originall.png',
+              'Kripik Original',
+              'Rasa original gurih dan renyah',
+              'Rp. 15.000'
+            )"
+              >
+                Detail Product
+              </button>
+            </div>
+          </div>
+
+          <!-- PRODUCT 4 -->
+          <div class="product-price">
+            <img src="../img/rasakeju.png" alt="" />
+            <div class="caption-price">
+              <p>Kripik Keju</p>
+              <p><span>(gurih dan asin)</span></p>
+              <p>Rp. 12.000</p>
+              <button
+                type="button"
+                onclick="openProduct(
+              '../img/rasakeju.png',
+              'Kripik Keju',
+              'Keju gurih dan asin',
+              'Rp. 15.000'
+            )"
+              >
+                Detail Product
+              </button>
+            </div>
+          </div>
+
+          <!-- PRODUCT 5 -->
+          <div class="product-price">
+            <img src="../img/rasapedas.png" alt="" />
+            <div class="caption-price">
+              <p>Kripik Pedas</p>
+              <p><span>(pedas dan membara)</span></p>
+              <p>Rp. 15.000</p>
+              <button
+                type="button"
+                onclick="openProduct(
+              '../img/rasapedas.png',
+              'Kripik Pedas',
+              'Pedas gurih bikin nagih',
+              'Rp. 15.000'
+            )"
+              >
+                Detail Product
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OVERLAY -->
+    <div class="product-overlay" id="productOverlay"></div>
+
+    <!-- MODAL DETAIL -->
+    <div class="product-modal" id="productModal">
+      <span class="modal-close" onclick="closeProduct()">×</span>
+      <img id="modalImg" src="" alt="" />
+      <h2 id="modalTitle"></h2>
+      <p id="modalDesc"></p>
+      <p class="modal-price" id="modalPrice"></p>
+      <button>Beli Sekarang</button>
+    </div>
+    <!-- content product end -->
+
+    <!-- content contact start -->
+    <section class="container-contact" id="contact">
+      <div class="head-contact">
+        <h1>Contact <span>Us</span></h1>
+        <p>
+          Lorem ipsum dolor sit amet consectetur, adipisicing elit. Tempore
+          placeat tempora odio, itaque assumenda nam.
+        </p>
+      </div>
+      <div class="contact-info">
+        <div class="location-info">
+          <i data-feather="map-pin"></i>
+          <h4>Main Location</h4>
+          <p>123 Food Street</p>
+          <p>Babakan Irigasi</p>
+        </div>
+        <div class="call-info">
+          <i data-feather="phone-call"></i>
+          <h4>Call Us</h4>
+          <p>08814538575</p>
+        </div>
+        <div class="hours-info">
+          <i data-feather="clock"></i>
+          <h4>Hours</h4>
+          <p>Senin-Sabtu: 10AM-10PM</p>
+        </div>
+      </div>
+      <div class="contact-button">
+        <a href="#">Find Nearest Location</a>
+      </div>
+    </section>
+    <!-- content contact end -->
+
+    <!-- content footer start -->
+    <section class="container-footer">
+      <div class="head-footer">
+        <i data-feather="facebook"></i>
+        <i data-feather="twitter"></i>
+        <i data-feather="instagram"></i>
+        <i data-feather="youtube"></i>
+      </div>
+      <div class="content-footer">
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis
+          nostrum inventore odit dolor alias! Optio quidem nisi distinctio
+          explicabo, ea aliquid labore. Consectetur dolorum ipsam laborum quidem
+          ratione, a reprehenderit?
+        </p>
+        <h1>Kripik<span>Mbosri</span></h1>
+        <h4>Bandung Kota | Babakan Irigasi</h4>
+        <h4>2025</h4>
+      </div>
+    </section>
+    <!-- content footer end -->
+
+    <!-- feather icons -->
+    <script>
+      feather.replace();
+    </script>
+
+    <script src="../javascript/utama.js" defer></script>
+  </body>
+</html>
